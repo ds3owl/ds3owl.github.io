@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://ds3owl.github.io/sitemap.xml
+Sitemap: https://ds3owl.github.io/islebar/sitemap.xml
